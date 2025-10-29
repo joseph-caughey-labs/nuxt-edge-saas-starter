@@ -1,0 +1,31 @@
+# Node
+node_modules
+
+# Nuxt build outputs
+.nuxt
+.output
+.dist
+coverage
+
+# Playwright
+.playwright
+test-results
+
+# Environment files
+.env
+.env.local
+.env.*
+!.env.example
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.tgz
+*.zip
+pnpm-lock.yaml
